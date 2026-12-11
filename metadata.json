@@ -1,0 +1,6 @@
+{
+  "name": "Shadow Strike",
+  "description": "Tactical 3D FPS/TPS military shooter with 6 detailed maps, dynamic weather & day-night cycle, customizable weapons, AI campaign, and real-time online multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
